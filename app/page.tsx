@@ -89,16 +89,16 @@ const experience = [
     icon: Building2,
   },
   {
-    title: "Software Developer / Intern",
-    company: "Product & Startup Experience",
+    title: "Full Stack Developer & Business Analyst (Intern)",
+    company: "Coding Arena",
     duration: "2023 — 2024",
     description:
-      "Built full-stack products, contributed to problem-solving workflows, and accelerated product delivery across healthcare, productivity, and education use cases.",
-    icon: Code2,
+      "Engineered end-to-end full-stack web applications and conducted business analysis to translate complex requirements into scalable technical architectures, streamlined workflows, and high-performance digital products.",
+    icon: Briefcase,
   },
   {
-    title: "Tech Enthusiast",
-    company: "Self-driven Learning",
+    title: "Tech Enthusiast & Builder",
+    company: "Self-driven Learning & Projects",
     duration: "2022 — Present",
     description:
       "Continuously developing practical skills in AI, full-stack engineering, cloud basics, and modern product development to ship useful experiences.",
