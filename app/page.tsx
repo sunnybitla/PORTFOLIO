@@ -91,7 +91,7 @@ const experience = [
   {
     title: "Full Stack Developer & Business Analyst (Intern)",
     company: "Coding Arena",
-    duration: "2023 — 2024",
+    duration: "March 2026 — Present",
     description:
       "Engineered end-to-end full-stack web applications and conducted business analysis to translate complex requirements into scalable technical architectures, streamlined workflows, and high-performance digital products.",
     icon: Briefcase,
