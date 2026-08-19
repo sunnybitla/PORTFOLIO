@@ -1276,13 +1276,9 @@ export default function Home() {
         </section>
 
         {/* Footer */}
-        <footer className="relative px-6 py-12 border-t border-white/10 lg:px-8">
+        <footer className="relative px-6 py-10 border-t border-white/10 lg:px-8">
           <div className="mx-auto max-w-7xl text-center text-slate-400 text-sm">
-            <p>
-              Built with <span className="text-purple-400">React</span>, <span className="text-blue-400">Next.js</span>, and{" "}
-              <span className="text-pink-400">Framer Motion</span>. Designed for impact.
-            </p>
-            <p className="mt-2">© 2024 Sunnie Bitla. All rights reserved.</p>
+            <p>© {new Date().getFullYear()} Sunnie Bitla. All rights reserved.</p>
           </div>
         </footer>
 
