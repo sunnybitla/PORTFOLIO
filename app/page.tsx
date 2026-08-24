@@ -122,6 +122,20 @@ const projects = [
     githubHref: "https://github.com/jarosuntechnologies-rgb/jarosun",
   },
   {
+    title: "Health Care RAG Model",
+    subtitle: "Clinical AI & Guideline Retrieval Engine",
+    stack: ["Python", "FastAPI", "LangChain", "RAG / LLMs", "Vector DB", "React"],
+    description:
+      "An intelligent clinical Retrieval-Augmented Generation (RAG) assistant designed for evidence-based medical guideline retrieval, clinical document ingestion, and context-grounded AI search.",
+    results: [
+      "Evidence-based clinical guideline search & retrieval",
+      "Medical document ingestion & vector embedding pipeline",
+      "Context-grounded medical Q&A with verifiable citations",
+    ],
+    href: "https://healthcare-rag-frontend-8qf5.onrender.com/",
+    githubHref: "https://github.com/sunnybitla",
+  },
+  {
     title: "AI-Job Applier",
     subtitle: "AI Career Automation",
     stack: ["Python", "FastAPI", "React", "OpenAI / LLMs", "Playwright"],
@@ -727,7 +741,7 @@ export default function Home() {
               initial="hidden"
               whileInView="visible"
               viewport={{ once: true }}
-              className="grid gap-6 md:grid-cols-2 lg:grid-cols-3"
+              className="grid gap-6 md:grid-cols-2"
             >
               {projects.map((project, idx) => {
                 const isLive = project.href.startsWith("http");
